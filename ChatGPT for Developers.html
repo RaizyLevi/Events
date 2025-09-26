@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<!-- saved from url=(0028)https://chat.yishreylev.net/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <link rel="icon" type="image/svg+xml" href="https://chat.yishreylev.net/speechgpt.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:image" content="https://speechgpt.app/speechgpt.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <title>ChatGPT for Developers</title>
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden; /* Prevent scrolling */
+        display: flex;
+        flex-direction: column;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+      }
+
+      #root {
+        flex: 1; /* Take up remaining space */
+        overflow: auto; /* Allow scrolling within the content area if necessary */
+      }
+
+      header {
+        background-color: #ec4899;
+        padding: 0.5em;
+        text-align: center;
+        font-size: 18px;
+      }
+
+      header,
+      footer {
+        flex-shrink: 0; /* Ensure header and footer don't shrink */
+        color: white;
+        text-align: center;
+        direction: rtl;
+      }
+
+      footer {
+        background-color: #b883eb;
+        padding: 0.5em 0 0 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-shrink: 0; /* Ensure footer doesn't shrink */
+        color: white;
+      }
+
+      footer a {
+        font-weight: 700;
+        color: white;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      footer #general {
+        background-color: #bbc0c7;
+        color: white;
+        padding: 0.5em;
+        width: 100%;
+      }
+
+      footer #donate-footer {
+        text-align: center;
+        font-weight: 600;
+        font-size: 16px;
+        margin-bottom: 0.5em;
+      }
+    </style>
+    <script type="module" crossorigin="" src="./ChatGPT for Developers_files/index-800c7e19.js.הורדה"></script>
+    <link rel="stylesheet" href="./ChatGPT for Developers_files/index-b7116f17.css">
+  <script src="./ChatGPT for Developers_files/card-injection.js.הורדה"></script><style>#netfree-popup-window-main{position:fixed;background:#ffffff;padding:0;margin:0;transition:right 0.3s ease, left 0.3s ease;z-index:9999999999;direction:rtl;box-sizing:border-box;top:0;bottom:0;height:100%;right:-250px;width:250px;background-color:rgba(0,0,255,0);pointer-events:none}#netfree-popup-window-hand-pull{background-image:url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+DQo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgd2lkdGg9IjAuMTc3MjEzaW4iIGhlaWdodD0iMC44MjYwNTFpbiIgdmVyc2lvbj0iMS4xIiBzaGFwZS1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgdGV4dC1yZW5kZXJpbmc9Imdlb21ldHJpY1ByZWNpc2lvbiIgaW1hZ2UtcmVuZGVyaW5nPSJvcHRpbWl6ZVF1YWxpdHkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIg0Kdmlld0JveD0iMCAwIDEwOTcxIDUxMTQxIg0KIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj4NCiA8ZyBpZD0iTGF5ZXJfeDAwMjBfMSI+IA0KICA8Y2lyY2xlIGZpbGw9IiMyNDNFNEMiIGN4PSIzOTAyIiBjeT0iMzkwMiIgcj0iMzkwMiIvPg0KICA8Y2lyY2xlIGZpbGw9IiMyNDNFNEMiIGN4PSIzOTAyIiBjeT0iMTgzNDciIHI9IjM5MDIiLz4NCiAgPGNpcmNsZSBmaWxsPSIjMjQzRTRDIiBjeD0iMzkwMiIgY3k9IjMyNzkzIiByPSIzOTAyIi8+DQogIDxjaXJjbGUgZmlsbD0iIzI0M0U0QyIgY3g9IjM5MDIiIGN5PSI0NzIzOSIgcj0iMzkwMiIvPg0KICA8cmVjdCBmaWxsPSJub25lIiB3aWR0aD0iMTA5NzEiIGhlaWdodD0iNTExNDEiLz4NCiA8L2c+DQo8L3N2Zz4NCg==);background-size:88%;background-repeat:no-repeat;width:15px;left:-15px;height:50px;position:absolute;top:10px;bottom:10px;margin:auto;cursor:pointer;pointer-events:all}#netfree-popup-window-iframe{width:100%;height:100%;border:0;margin:0;padding:0;position:relative;display:block;visibility:hidden;transition:visibility 0.3s}#netfree-popup-window-main.active #netfree-popup-window-iframe{visibility:visible;transition:visibility 0.3s}.netfree-popup-window-mouseenter{opacity:.7;-webkit-filter:blur(2px)}.netfree-popup-window-click{opacity:.2}#netfree-popup-window-main.active{right:0px;pointer-events:all}#netfree-popup-window-main.h-position-left{right:auto;left:-250px}#netfree-popup-window-main.h-position-left.active{right:auto;left:0px}#netfree-popup-window-main.h-position-left #netfree-popup-window-hand-pull{left:auto;right:-15px;background-position-x:200%}#netfree-popup-window-main.v-position-top #netfree-popup-window-hand-pull{margin:20px 0 auto 0}#netfree-popup-window-main.v-position-bottom #netfree-popup-window-hand-pull{margin:auto 0 20px 0}@media print{#netfree-popup-window-main{display:none}#netfree-popup-window{display:none}}@media only screen and (max-height: 750px){#netfree-popup-window-main{right:-309px;width:309px}#netfree-popup-window-main.h-position-left{left:-309px}}@media only screen and (max-device-width: 760px) and (orientation: landscape){#netfree-popup-window-main{right:-280px;width:280px}#netfree-popup-window-main.h-position-left{left:-280px}}@media only screen and (max-device-width: 1200px) and (min-width: 760px) and (orientation: landscape){#netfree-popup-window-main{right:-302px;width:302px}#netfree-popup-window-main.h-position-left{left:-302px}}@media only screen and (max-device-width: 1200px) and (min-device-width: 750px) and (orientation: portrait){#netfree-popup-window-main{right:-270px;width:270px}#netfree-popup-window-main.h-position-left{left:-270px}}@media only screen and (max-device-width: 700px) and (orientation: portrait){#netfree-popup-window-main{right:-222px;width:222px}#netfree-popup-window-main.h-position-left{left:-222px}}@media print{#netfree-popup-window-main{display:none}}
+</style><style id="_goober"> @keyframes go2264125279{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go3020080000{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}@keyframes go463499852{from{transform:scale(0) rotate(90deg);opacity:0;}to{transform:scale(1) rotate(90deg);opacity:1;}}@keyframes go1268368563{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@keyframes go1310225428{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go651618207{0%{height:0;width:0;opacity:0;}40%{height:0;width:6px;opacity:1;}100%{opacity:1;height:10px;}}@keyframes go901347462{from{transform:scale(0.6);opacity:0.4;}to{transform:scale(1);opacity:1;}}.go4109123758{z-index:9999;}.go4109123758 > *{pointer-events:auto;}</style></head>
+  <body>
+    <header id="message-header">
+      <a style="font-weight: 700" target="_blank" href="https://chat.malkabruk.co.il/">
+        לחצו כאן למעבר לצ'אט החדש ✨ יותר נוח, יותר מהיר, יותר משוכלל 👈
+      </a>
+    </header>
+    <div id="root"><div class="bg-slate-100 flex h-full relative"><div style="position: fixed; z-index: 9999; inset: 16px; pointer-events: none;"></div><div class="z-10 w-80 py-8 px-4 lg:ml-3 bg-white rounded-2xl absolute lg:relative transition-transform duration-500 ease-in-out transform -translate-x-full lg:transform lg:translate-x-0" style="z-index: 1; height: calc(100% - 24px); margin-top: 12px; margin-bottom: 12px;"><div class="flex flex-col h-full"><p class="pb-2 hover:underline"><a target="_blank" href="https://forms.gle/W85UxGNjQzq4UcmL7">👆 Click to contact us or report an issue</a></p><hr class="pb-3"><div class="flex flex-row w-full justify-between space-x-1"><div class="border border-slate-200 h-10 rounded-lg px-3 flex flex-row justify-between items-center py-2 w-full"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-gray-400"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"></path><path d="M21 21l-6 -6"></path></svg><input type="text" class="focus:outline-none text-base text-gray-700 py-1.5 w-full px-3 shadow-sm" placeholder="Search..." value=""></div></div><div class="mt-2 space-y-2 overflow-y-scroll flex-grow"><div name="messages" class="flex-grow rounded-lg space-y-1 h-full"><div class="group relative h-10 rounded-lg flex flex-row justify-between items-center px-3 hover:cursor-pointer bg-slate-100"><div class="text-left flex items-center space-x-2"><svg class="w-4 h-4 text-blue-300" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"></circle></svg><div class="text-gray-700 truncate w-44 false">New Conversation</div></div><div class="flex flex-row items-center"><div class="right-1 group-hover:opacity-100 sm:opacity-0 transition-colors duration-100 flex flex-row sm:space-x-0.5"><div class="relative ml-3" data-headlessui-state=""><div><button class="flex max-w-xs items-center rounded-full text-sm focus:outline-none" id="headlessui-menu-button-:r0:" type="button" aria-haspopup="menu" aria-expanded="false" data-headlessui-state=""><div class="mr-1 p-1 font-bold flex flex-row justify-center active:bg-slate-200 hover:bg-slate-100 rounded-lg"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-gray-500"><path d="M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M12 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path><path d="M12 5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></div></button></div></div></div><div class="text-gray-500 text-sm items-center bg-slate-100 w-6 h-6 flex justify-center rounded-lg">18</div></div></div></div></div><div class="flex flex-row items-center justify-between space-x-1"><button class="h-10 flex items-center rounded-lg flex-row hover:bg-slate-100 w-full active:bg-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-slate-500 mx-2"><path d="M12 5l0 14"></path><path d="M5 12l14 0"></path></svg><div class="text-gray-600 select-none">New Conversation</div></button><div class="hover:bg-slate-100 rounded-lg"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center hover:bg-slate-100 active:bg-slate-200"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 text-slate-500 stroke-2"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button></div></div></div></div><div class="flex-grow flex justify-center items-end px-3 opacity-100"><div class="max-w-180 w-full flex flex-col h-full justify-between pb-3 dark:bg-gray-900"><div class="overflow-y-scroll h-full"><div class="flex flex-col sm:pt-16 sticky pt-16"><svg width="393" height="316" viewBox="0 0 393 316" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-16 h-16 ml-2 sm:w-24 sm:h-24"><path d="M0 92.5C0 77.8645 11.8645 66 26.5 66C41.1355 66 53 77.8645 53 92.5V223.5C53 238.136 41.1355 250 26.5 250C11.8645 250 0 238.136 0 223.5V92.5Z" fill="url(#paint0_linear_1_37)"></path><path d="M255 114.5C255 99.8645 266.864 88 281.5 88C296.136 88 308 99.8645 308 114.5V201.5C308 216.136 296.136 228 281.5 228C266.864 228 255 216.136 255 201.5V114.5Z" fill="url(#paint1_linear_1_37)"></path><path d="M85 26.5C85 11.8645 96.8645 0 111.5 0C126.136 0 138 11.8645 138 26.5V289.5C138 304.136 126.136 316 111.5 316C96.8645 316 85 304.136 85 289.5V26.5Z" fill="url(#paint2_linear_1_37)"></path><path d="M170 70.5C170 55.8644 181.864 44 196.5 44C211.136 44 223 55.8645 223 70.5V245.5C223 260.136 211.136 272 196.5 272C181.864 272 170 260.136 170 245.5V70.5Z" fill="url(#paint3_linear_1_37)"></path><path d="M340 157.5C340 142.864 351.864 131 366.5 131C381.136 131 393 142.864 393 157.5C393 172.136 381.136 184 366.5 184C351.864 184 340 172.136 340 157.5Z" fill="url(#paint4_linear_1_37)"></path><defs><lineargradient id="paint0_linear_1_37" x1="393" y1="158" x2="9.38324e-06" y2="158" gradientUnits="userSpaceOnUse"><stop offset="0.0416667" stop-color="#EC4899"></stop><stop offset="0.498667" stop-color="#A855F7"></stop><stop offset="1" stop-color="#6366F1"></stop></lineargradient><lineargradient id="paint1_linear_1_37" x1="393" y1="158" x2="9.38324e-06" y2="158" gradientUnits="userSpaceOnUse"><stop offset="0.0416667" stop-color="#EC4899"></stop><stop offset="0.498667" stop-color="#A855F7"></stop><stop offset="1" stop-color="#6366F1"></stop></lineargradient><lineargradient id="paint2_linear_1_37" x1="393" y1="158" x2="9.38324e-06" y2="158" gradientUnits="userSpaceOnUse"><stop offset="0.0416667" stop-color="#EC4899"></stop><stop offset="0.498667" stop-color="#A855F7"></stop><stop offset="1" stop-color="#6366F1"></stop></lineargradient><lineargradient id="paint3_linear_1_37" x1="393" y1="158" x2="9.38324e-06" y2="158" gradientUnits="userSpaceOnUse"><stop offset="0.0416667" stop-color="#EC4899"></stop><stop offset="0.498667" stop-color="#A855F7"></stop><stop offset="1" stop-color="#6366F1"></stop></lineargradient><lineargradient id="paint4_linear_1_37" x1="393" y1="158" x2="9.38324e-06" y2="158" gradientUnits="userSpaceOnUse"><stop offset="0.0416667" stop-color="#EC4899"></stop><stop offset="0.498667" stop-color="#A855F7"></stop><stop offset="1" stop-color="#6366F1"></stop></lineargradient></defs></svg><div class="flex flex-row py-2 justify-between items-center w-full"><div class="text-2xl font-bold text-left text-gray-800"><span class="font-bold ml-2 decoration-purple-500 animate-text text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500">ChatGPT for Developers</span></div><div></div></div></div><div name="messages" class="flex-grow border border-slate-300 rounded-lg p-4 mb-4"><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>  אני רוצה לבנות אפליקציה של לוח שנה שמציגה אירועים  אני רוצה שיהיו 3 כפתורים הוספה מחיקה והצגה אני רוצה שהכפתורים יהיו מעוצבים יש כאן קישור <a class="link" target="_blank" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js">https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js</a> </p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>כדי לבנות אפליקציה של לוח שנה המציגה אירועים עם כפתורים להוספה, מחיקה והצגה, תוכל להשתמש ב-FullCalendar כבסיס. הנה דוגמה בסיסית של קוד HTML ו-JavaScript:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-comment">/* עיצוב כפתורים */</span>
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                calendar.<span class="hljs-title function_">addEvent</span>({
+                    <span class="hljs-attr">title</span>: title,
+                    <span class="hljs-attr">start</span>: date,
+                    <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                });
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>הקוד כולל כפתורים להוספת, מחיקת והצגת אירועים בלוח השנה. תוודא ש-FullCalendar מסודר מראש לפני השימוש.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>אני רוצה שתציג לי גם את הלוח שנה וכן בלחיצה על כל כפתור תתן לי להכניס נתונים למחיקה הוספה או הצגה</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>כדי להוסיף את הפונקציות של הכנסת נתונים בכל לחיצה על כפתור, תוכל לעדכן את הקוד הקודם כך:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    calendar.<span class="hljs-title function_">addEvent</span>({
+                        <span class="hljs-attr">title</span>: title,
+                        <span class="hljs-attr">start</span>: date,
+                        <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                    });
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-keyword">if</span> (events.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'No events found'</span>);
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>שינויים שביצעתי בקוד:</p><p class="li-container"><span class="whitespace-pre"></span><span class="ol-block">1.</span><span>הוספת בדיקות כדי לוודא שהכנסתי נתונים לאירועים לפני ההוספה.</span></p><p class="li-container"><span class="whitespace-pre"></span><span class="ol-block">2.</span><span>הוספת הודעה במקרה שאין אירועים להציג.</span></p><br><p>עם הקוד הזה, תוכל להוסיף, למחוק ולהציג אירועים עם אפשרויות להגדרת נתונים כשטוענים את הלוח שנה.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>מה לא ברור אני רוצה שתציג לי לוח שנה</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>כדי להציג לוח שנה ולהתמודד עם הוספה, מחיקה והצגה של אירועים באמצעות FullCalendar, הנה דוגמה מלאה שמראה את הלוח שנה עם פעולות נוספות:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    calendar.<span class="hljs-title function_">addEvent</span>({
+                        <span class="hljs-attr">title</span>: title,
+                        <span class="hljs-attr">start</span>: date,
+                        <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                    });
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-keyword">if</span> (events.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'No events found'</span>);
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>קוד זה מציג לוח שנה באמצעות FullCalendar ומאפשר לך להוסיף, למחוק ולהציג אירועים בעזרת כפתורים. עליך להוסיף את הקוד בקובץ HTML ולוודא שאתה מחובר לאינטרנט כדי לטעון את ספריית FullCalendar מה-CDN.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>למה אתה לא מראה לי על המסך לוח שנה?????</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>הקוד שסיפקתי מציג לוח שנה על המסך באמצעות FullCalendar, אך אם אתה לא רואה את הלוח שנה, ייתכן שיש בעיה בהטמעה או בשימוש ב-CDN. ודא שהקוד הוא כפי שמצורף למעלה ושהאינטרנט שלך פעיל.</p><br><p>אם יש בעיות נוספות, כמו הודעות שגיאה במדפדפן, אנא בדוק את הקונסול של JavaScript או נסה להריץ את הקוד בדפדפן אחר. </p><br><p>הנה שוב הקוד שאתה צריך:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/main.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    calendar.<span class="hljs-title function_">addEvent</span>({
+                        <span class="hljs-attr">title</span>: title,
+                        <span class="hljs-attr">start</span>: date,
+                        <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                    });
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-keyword">if</span> (events.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'No events found'</span>);
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>אם יש בעיות טכניות, אני ממליץ לבדוק את הקונסול או הפלט של הדפדפן כדי לראות אם קיימת שגיאה כלשהי.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>זה השגיאה שמתקבלת בקונסול:</p><p>index.html:35 Uncaught ReferenceError: FullCalendar is not defined</p><p>    at HTMLDocument.&lt;anonymous&gt; (index.html:35:28)</p><p>(anonymous) @ index.html:35</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>שגיאה זו מצביעה על כך שהספרייה של FullCalendar לא נטענה כראוי. אפשר לוודא שהקישורים שהשתמשת בהם נכונים ושאין בעיות גישה לאינטרנט.</p><br><p>נסה את הקוד הבא הכולל את הגרסה הנכונה של FullCalendar, באמצעות שורות של CSS ו-JS מכוונות:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    calendar.<span class="hljs-title function_">addEvent</span>({
+                        <span class="hljs-attr">title</span>: title,
+                        <span class="hljs-attr">start</span>: date,
+                        <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                    });
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-keyword">if</span> (events.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'No events found'</span>);
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>שינויי הקוד עשו שימוש בגרסה 5.11.3 של FullCalendar. ודא שיש לך חיבור לאינטרנט ושהקוד הזה מופעל בתוך דף HTML חדש. במידה והשגיאה נמשכת, כדאי לבדוק אם יש בעיות כלשהן עם ההגדרות של הדפדפן שלך או הגבלות ברשת.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>אני רוצה להשתמש בשרת  <a class="link" target="_blank" href="https://fullcalendar.io/docs/initialize-globals">https://fullcalendar.io/docs/initialize-globals</a></p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>כדי להשתמש ב- FullCalendar דרך השרת הרשותי שציינת, תוכל להשתמש בשיטות ההגדרה של FullCalendar שנמצאות במסמכי התיעוד. הנה דוגמה בסיסית להטמעה מ- CDN עם הגדרות פשטניות שמראה כיצד להשתמש ב- FullCalendar:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-class">.button</span> {
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">padding</span>: <span class="hljs-number">10px</span> <span class="hljs-number">15px</span>;
+            <span class="hljs-attribute">background-color</span>: <span class="hljs-number">#007BFF</span>;
+            <span class="hljs-attribute">color</span>: <span class="hljs-number">#fff</span>;
+            <span class="hljs-attribute">border</span>: none;
+            <span class="hljs-attribute">border-radius</span>: <span class="hljs-number">5px</span>;
+            <span class="hljs-attribute">cursor</span>: pointer;
+        }
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar App<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>הוסף אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"removeEvent"</span>&gt;</span>מחק אירוע<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"button"</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"showEvents"</span>&gt;</span>הצג אירועים<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: []
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    calendar.<span class="hljs-title function_">addEvent</span>({
+                        <span class="hljs-attr">title</span>: title,
+                        <span class="hljs-attr">start</span>: date,
+                        <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                    });
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'removeEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> eventId = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event ID to remove:'</span>);
+                <span class="hljs-keyword">var</span> event = calendar.<span class="hljs-title function_">getEventById</span>(eventId);
+                <span class="hljs-keyword">if</span> (event) {
+                    event.<span class="hljs-title function_">remove</span>();
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Event not found'</span>);
+                }
+            });
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'showEvents'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> events = calendar.<span class="hljs-title function_">getEvents</span>();
+                <span class="hljs-keyword">if</span> (events.<span class="hljs-property">length</span> &gt; <span class="hljs-number">0</span>) {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'Current Events: '</span> + events.<span class="hljs-title function_">map</span>(<span class="hljs-function"><span class="hljs-params">event</span> =&gt;</span> event.<span class="hljs-property">title</span>).<span class="hljs-title function_">join</span>(<span class="hljs-string">', '</span>));
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-title function_">alert</span>(<span class="hljs-string">'No events found'</span>);
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>קוד זה משתמש ב-CDN של FullCalendar כדי לטעון את הספרייה לכדי הצגת לוח שנה, עם כפתורים להוספת, מחיקת והצגת אירועים. תוודא שהאינטרנט שלך מחובר ושהקישורים לספריות נכונים.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p><a class="link" target="_blank" href="https://eventsapi.onrender.com/api/Events">https://eventsapi.onrender.com/api/Events</a> זה השרת</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>כדי להשתמש ב-API שציינת (<a class="link" target="_blank" href="https://eventsapi.onrender.com/api/Events)">https://eventsapi.onrender.com/api/Events)</a> במגה עם FullCalendar, תצטרך לבצע קריאות API כדי לטעון אירועים ולהוסיף, למחוק או לעדכן אירועים. הנה דוגמה בסיסית:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar API Example<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>Add Event<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: <span class="hljs-keyword">function</span>(<span class="hljs-params">fetchInfo, successCallback, failureCallback</span>) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>)
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                            <span class="hljs-comment">// Assuming the server returns an array of events with title, start, end</span>
+                            <span class="hljs-title function_">successCallback</span>(data);
+                        })
+                        .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                            <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error fetching events:'</span>, error);
+                            <span class="hljs-title function_">failureCallback</span>();
+                        });
+                },
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>, {
+                        <span class="hljs-attr">method</span>: <span class="hljs-string">'POST'</span>,
+                        <span class="hljs-attr">headers</span>: {
+                            <span class="hljs-string">'Content-Type'</span>: <span class="hljs-string">'application/json'</span>,
+                        },
+                        <span class="hljs-attr">body</span>: <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        })
+                    })
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                        calendar.<span class="hljs-title function_">addEvent</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        });
+                    })
+                    .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error adding event:'</span>, error);
+                    });
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>בקוד הזה:</p><p class="li-container"><span class="whitespace-pre"></span><span class="ul-block">•</span><span>לוח השנה טוען אירועים מה-API כשנפתח.</span></p><p class="li-container"><span class="whitespace-pre"></span><span class="ul-block">•</span><span>יש כפתור להוספת אירוע שמבצע POST לאותו API כדי להוסיף אירוע חדש.</span></p><br><p>הקוד הזה מתחשב במבנה הבסיסי של האירועים המתקבלים משרת ה-API. ודא שה-API שלך תומך בקריאות GET ו-POST בהתאם למבנה המצופה.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>Uncaught ReferenceError: FullCalendar is not defined</p><p>    at HTMLDocument.&lt;anonymous&gt; (index.html:25:28)</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>השגיאה "FullCalendar is not defined" מצביעה על כך שהספרייה של FullCalendar לא נטענה כראוי. יש לוודא שאתה טוען את הקבצים המתאימים באופן נכון. במידה והשתמשת בגישה ישירה מה-CDN, הקפד להציג את הקבצים לפני השימוש בהם בקוד JavaScript.</p><br><p>הנה קוד מעודכן המוודא שהפריטים מקושרים כראוי:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.css"</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"stylesheet"</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.js"</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar API Example<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>Add Event<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: <span class="hljs-keyword">function</span>(<span class="hljs-params">fetchInfo, successCallback, failureCallback</span>) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>)
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                            <span class="hljs-title function_">successCallback</span>(data); <span class="hljs-comment">// העבר את הנתונים ל-FullCalendar</span>
+                        })
+                        .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                            <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error fetching events:'</span>, error);
+                            <span class="hljs-title function_">failureCallback</span>(); <span class="hljs-comment">// קריאה שנכשלה</span>
+                        });
+                },
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>, {
+                        <span class="hljs-attr">method</span>: <span class="hljs-string">'POST'</span>,
+                        <span class="hljs-attr">headers</span>: {
+                            <span class="hljs-string">'Content-Type'</span>: <span class="hljs-string">'application/json'</span>,
+                        },
+                        <span class="hljs-attr">body</span>: <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        })
+                    })
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                        calendar.<span class="hljs-title function_">addEvent</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        });
+                    })
+                    .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error adding event:'</span>, error);
+                    });
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>ודא שאתה מחובר לאינטרנט כאשר אתה מפעיל קוד זה בדפדפן. אם הבעיה נמשכת, בדוק את הקונסול כדי לראות אם הספריות נטענות כראוי.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>index.html:25 Uncaught ReferenceError: FullCalendar is not defined</p><p>    at HTMLDocument.&lt;anonymous&gt;</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div><div class="group relative rounded-lg hover:bg-slate-200 p-2 flex flex-row space-x-3 transition-colors duration-100"><div class="flex-shrink-0 bg-gradient-to-r from-amber-500 via-lime-500 to-emerald-500 h-8 w-8 rounded-full"></div><bdi><div class="py-1 text-gray-800 markdown-content"><p>השגיאה "FullCalendar is not defined" מצביעה על כך שהספרייה של FullCalendar לא נטענה כראוי. ודא שאתה טוען את הקבצים בצורה נכונה והקפד על הסדר בו נטענות הספריות.</p><br><p>אם הבעיה נמשכת, אני ממליץ לבדוק את חיבור האינטרנט שלך ואת הגדרות הרשת. שים לב להשתמש בגרסה העדכנית של FullCalendar מה-CDN. </p><br><p>אם אתה רוצה להיעזר בכדי לקבל את רכיבי FullCalendar בצורה נכונה, הנה דוגמה בסיסית:</p><br><pre class="group"><code class="language-html"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"UTF-8"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1.0"</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">href</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.css'</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">'stylesheet'</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">'https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/5.11.3/main.min.js'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">style</span>&gt;</span><span class="language-css">
+        <span class="hljs-selector-id">#calendar</span> {
+            <span class="hljs-attribute">max-width</span>: <span class="hljs-number">900px</span>;
+            <span class="hljs-attribute">margin</span>: <span class="hljs-number">40px</span> auto;
+        }
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">style</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Calendar API Example<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">id</span>=<span class="hljs-string">'calendar'</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"addEvent"</span>&gt;</span>Add Event<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span>&gt;</span><span class="language-javascript">
+        <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'DOMContentLoaded'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+            <span class="hljs-keyword">var</span> calendarEl = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'calendar'</span>);
+
+            <span class="hljs-keyword">var</span> calendar = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FullCalendar</span>.<span class="hljs-title class_">Calendar</span>(calendarEl, {
+                <span class="hljs-attr">initialView</span>: <span class="hljs-string">'dayGridMonth'</span>,
+                <span class="hljs-attr">events</span>: <span class="hljs-keyword">function</span>(<span class="hljs-params">fetchInfo, successCallback, failureCallback</span>) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>)
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                        .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                            <span class="hljs-title function_">successCallback</span>(data);
+                        })
+                        .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                            <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error fetching events:'</span>, error);
+                            <span class="hljs-title function_">failureCallback</span>();
+                        });
+                },
+            });
+
+            calendar.<span class="hljs-title function_">render</span>();
+
+            <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">'addEvent'</span>).<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">'click'</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params"></span>) {
+                <span class="hljs-keyword">var</span> title = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Title:'</span>);
+                <span class="hljs-keyword">var</span> date = <span class="hljs-title function_">prompt</span>(<span class="hljs-string">'Enter Event Date (YYYY-MM-DD):'</span>);
+                <span class="hljs-keyword">if</span> (title &amp;&amp; date) {
+                    <span class="hljs-title function_">fetch</span>(<span class="hljs-string">'https://eventsapi.onrender.com/api/Events'</span>, {
+                        <span class="hljs-attr">method</span>: <span class="hljs-string">'POST'</span>,
+                        <span class="hljs-attr">headers</span>: {
+                            <span class="hljs-string">'Content-Type'</span>: <span class="hljs-string">'application/json'</span>,
+                        },
+                        <span class="hljs-attr">body</span>: <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        })
+                    })
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">response</span> =&gt;</span> response.<span class="hljs-title function_">json</span>())
+                    .<span class="hljs-title function_">then</span>(<span class="hljs-function"><span class="hljs-params">data</span> =&gt;</span> {
+                        calendar.<span class="hljs-title function_">addEvent</span>({
+                            <span class="hljs-attr">title</span>: title,
+                            <span class="hljs-attr">start</span>: date,
+                            <span class="hljs-attr">allDay</span>: <span class="hljs-literal">true</span>
+                        });
+                    })
+                    .<span class="hljs-title function_">catch</span>(<span class="hljs-function"><span class="hljs-params">error</span> =&gt;</span> {
+                        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">'Error adding event:'</span>, error);
+                    });
+                }
+            });
+        });
+    </span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span>
+</code></pre><br><p>בחרו את הספרייה העדכנית שיש לה מסמכים, והשתמשו בקוד למעלה לוודא שהיא נטענת בהצלחה.</p></div></bdi><div class="absolute right-2 top-2 group-hover:opacity-100 opacity-0 transition-colors duration-100 flex-row space-x-0.5 hidden"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center undefined"></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M4 7l16 0"></path><path d="M10 11l0 6"></path><path d="M14 11l0 6"></path><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"></path><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center bg-slate-100 active:bg-slate-300 rounded-sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-slate-500"><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z"></path><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2"></path></svg></button></div></div></div></div><div class=""><div class="flex flex-row justify-between py-1"><div class="flex flex-row space-x-1"><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center hover:bg-slate-200 active:bg-slate-300"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-slate-500"><path d="M4.05 11a8 8 0 1 1 .5 4m-.5 5v-5h5"></path></svg></button><button class="font-bold py-2 px-2 rounded-md flex flex-row justify-center hover:bg-slate-200 active:bg-slate-300"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-slate-500"><path d="M20 6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-11l-5 -5a1.5 1.5 0 0 1 0 -2l5 -5z"></path><path d="M12 10l4 4m0 -4l-4 4"></path></svg></button></div></div><div class="flex flex-col space-y-2"><textarea id="input" placeholder="Type your message..." class="bg-white rounded-lg px-4 py-2 w-full border-none focus:ring-0 focus:outline-none resize-none" style="height: 40px !important;"></textarea><div class="flex flex-row space-x-2 justify-end"><button type="button" class="flex flex-row items-center space-x-2 rounded-lg px-4 py-2 font-medium text-white bg-gradient-to-tr from-indigo-500 to-purple-500 transition-colors duration-300 cursor-not-allowed"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5"><path d="M10 14l11 -11"></path><path d="M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5"></path></svg><div>Send</div></button></div></div></div></div></div><div class="absolute top-4 left-4 lg:hidden"><button class="text-gray-900 bg-slate-200 p-1.5 rounded-lg hover:bg-slate-300 focus:outline-none"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 text-gray-500 stroke-2"><path d="M4 6l16 0"></path><path d="M4 12l16 0"></path><path d="M4 18l16 0"></path></svg></button></div><div class="absolute top-4 right-4 rounded-lg"><div class="relative" data-headlessui-state=""><button class="inline-flex items-center gap-x-1 text-sm font-semibold leading-6 text-gray-900 bg-slate-200 p-1.5 rounded-lg hover:bg-slate-300 focus:outline-none" type="button" aria-expanded="false" data-headlessui-state="" id="headlessui-popover-button-:r1:"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true" class="w-6 h-6 text-slate-500 stroke-2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.75a.75.75 0 110-1.5.75.75 0 010 1.5zM12 12.75a.75.75 0 110-1.5.75.75 0 010 1.5zM12 18.75a.75.75 0 110-1.5.75.75 0 010 1.5z"></path></svg></button></div></div></div></div>
+
+    <footer>
+      <div id="donate-footer">
+        צ'אט זה ממומן על ידי ישרי לב למען הכלל, כדי לאפשר שימוש בבינה מלאכותית עם סינון מוקפד ואיכותי עבור העוסקים בתחום התכנות לצורכי פרנסה.
+        <a target="_blank" href="https://www.matara.pro/nedarimplus/online/?mosad=2813479">
+          לתרומות לחצו כאן.
+        </a>
+      </div>
+      <div id="general">
+        © 2024. All rights reserved. Developed by
+        <a target="_blank" href="https://malkabruk.co.il/">Malka Bruk</a>
+      </div>
+    </footer>
+
+    
+  
+
+
+
+<script src="./ChatGPT for Developers_files/go-payment.js.הורדה" type="text/javascript" async=""></script>
+<script src="./ChatGPT for Developers_files/popup-card-init.js.הורדה" type="text/javascript" async=""></script>
+<textarea tabindex="-1" aria-hidden="true" style="min-height: 0px !important; max-height: none !important; height: 0px !important; visibility: hidden !important; overflow: hidden !important; position: absolute !important; z-index: -1000 !important; top: 0px !important; right: 0px !important; border-width: 0px; box-sizing: border-box; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, &quot;Noto Sans&quot;, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; font-size: 16px; font-style: normal; font-weight: 400; letter-spacing: normal; line-height: 24px; padding: 8px 16px; tab-size: 4; text-indent: 0px; text-rendering: auto; text-transform: none; width: 720px; word-break: normal;"></textarea><div style="position: fixed; width: 1px; height: 1px; margin: 0px; padding: 0px; overflow: hidden; top: -9999px; left: -9999px; z-index: 2147483647;"><div id="netfree-popup-window">
+    <div id="netfree-popup-window-main" class="h-position-right v-position-middle">
+        <span id="netfree-popup-window-hand-pull"></span>
+        <iframe id="netfree-popup-window-iframe" src="./ChatGPT for Developers_files/index.html"></iframe>
+    </div>
+</div>
+</div></body><iframe src="./ChatGPT for Developers_files/go-payment.html" style="height: 0px; width: 0px; display: none;"></iframe></html>
